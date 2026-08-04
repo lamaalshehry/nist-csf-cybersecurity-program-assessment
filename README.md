@@ -27,7 +27,8 @@ The assessment is based on the organization’s current-state cybersecurity envi
 
 This project uses the **NIST Cybersecurity Framework**, which helps organizations manage and reduce cybersecurity risk.
 
-<img width="2216" height="2075" alt="image" src="https://github.com/user-attachments/assets/2011db4d-12a9-43ca-8f7c-0cf97d503155" />
+[<img width="2216" height="2075" alt="image" src="https://github.com/user-attachments/assets/2011db4d-12a9-43ca-8f7c-0cf97d503155" />
+](https://github.com/lamaalshehry/nist-csf)
 
 The assessment is structured around the five NIST CSF core functions:
 
